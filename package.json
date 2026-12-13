@@ -35,7 +35,7 @@
   },
   "homepage": "https://github.com/wharflab/ast-grep-lang-dockerfile#readme",
   "dependencies": {
-    "@ast-grep/setup-lang": "0.0.6"
+    "@ast-grep/setup-lang": "0.0.7"
   },
   "peerDependencies": {
     "tree-sitter-cli": "0.26.8"
